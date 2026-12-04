@@ -1,7 +1,8 @@
 # BioMorph 3D Wiki
 
 BioMorph 3D is a real-time WebGL studio for parametric human anatomy sculpting, multilayer skin rendering,
-viscoelastic soft-body tissue and surface bio-fluid flow (Three.js r128, single-file v3.7 at the site root).
+viscoelastic soft-body tissue and surface bio-fluid flow (Three.js r128, modular TypeScript v3.7 at the site root;
+single-file v3.7 kept at `/v3.7-single/`).
 This wiki collects the **theory** behind each subsystem as it is actually implemented, the **findings** from
 reviews and audits (what broke, why, and how it was fixed), and the **original sources** the work is based on.
 
@@ -23,16 +24,17 @@ mirrored verbatim to the GitHub Wiki.
 | [Slider audit](Findings-Slider-Audit) | Headless audit of all 28 sliders, issues #6–#15 and their fixes, lessons learned |
 | [Guardrails](Findings-Guardrails) | Hard-won WebGL / geometry / hygiene rules and the bugs behind them |
 | [Code vs theory](Findings-Code-vs-Theory) | Where code, comments and cited theory disagree; suspected bugs B1–B5 |
+| [Phase 2 parity](Findings-Phase2-Parity) | Modular TypeScript architecture, golden-fixture parity, 12-view screenshot diff and smoke results |
 
 ## Reference
 | Page | Covers |
 | :--- | :--- |
 | [Sources](Sources) | Papers, books, repositories and libraries, with licences and where each is used |
-| [Phase 2 plan](https://github.com/plasmid-labs/plasmid-biomorpher/blob/main/docs/PHASE2_PLAN.md) | Plan to split the single-file app into TypeScript modules |
+| [Phase 2 plan](https://github.com/plasmid-labs/plasmid-biomorpher/blob/main/docs/PHASE2_PLAN.md) | Slice-by-slice plan to split the single-file app into TypeScript modules (status: complete) |
 | [Repository bootstrap guide](https://github.com/plasmid-labs/plasmid-biomorpher/blob/main/docs/REPO_BOOTSTRAP.md) | Original project brief, objectives and phased plan |
 | [Provenance](https://github.com/plasmid-labs/plasmid-biomorpher/blob/main/docs/PROVENANCE.md) | Where every file came from; licensing boundary |
 
 ## Keeping the wiki honest
-- Formulas and constants on theory pages must match `index.html`; cite identifiers and approximate line numbers.
+- Formulas and constants on theory pages must match the modular implementation under `src/` (and `v3.7-single/index.html`); cite identifiers and module paths or approximate line numbers.
 - Only cite sources listed in [Sources](Sources). Mark heuristics as heuristics.
 - When a fix changes behaviour, update the relevant theory page and add the finding in the same PR.

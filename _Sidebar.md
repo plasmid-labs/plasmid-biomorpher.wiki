@@ -11,6 +11,7 @@
 - [Slider audit](Findings-Slider-Audit)
 - [Guardrails](Findings-Guardrails)
 - [Code vs theory](Findings-Code-vs-Theory)
+- [Phase 2 parity](Findings-Phase2-Parity)
 
 **Reference**
 - [Sources](Sources)
