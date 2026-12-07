@@ -16,6 +16,7 @@ mirrored verbatim to the GitHub Wiki.
 | [Parametric anatomy](Theory-Parametric-Anatomy) | (u, θ) grid topology, watertight caps, shape-term evaluator, bilateral symmetry, feminine-only controls, age/muscle terms |
 | [Soft-body physics](Theory-Soft-Body-Physics) | Spring-to-rest model, poke/grab/pressure forces, tether, symmetric Jacobi smoothing, edge-length constraint |
 | [Bio-fluids](Theory-Bio-Fluids) | Continuous surface sampling, tangent-gravity droplet flow, stick–slip, coalescence, dripping, wet-trail film |
+| [Cloth & NeDO simulation](Theory-Cloth-Simulation) | Phase 3 (`v3.8` planned) spec: 114K-param NeDO GNN solver, Newton DAT collision, multi-panel `StitchEnergy` garments, two-way soft-tissue compression, wet-trail absorption & opt-in volumetric Neo-Hookean mode |
 
 ## Findings
 | Page | Covers |
@@ -25,12 +26,14 @@ mirrored verbatim to the GitHub Wiki.
 | [Guardrails](Findings-Guardrails) | Hard-won WebGL / geometry / hygiene rules and the bugs behind them |
 | [Code vs theory](Findings-Code-vs-Theory) | Where code, comments and cited theory disagree; suspected bugs B1–B5 |
 | [Phase 2 parity](Findings-Phase2-Parity) | Modular TypeScript architecture, golden-fixture parity, 12-view screenshot diff and smoke results |
+| [NeDO research](Findings-NeDO-Research) | Deep research on Neural Deformable Optimizer (`NEDW` weight spec, 27-stage WebGPU pipeline, `JointBody` DAT, V8 CPU benchmark & Phase 3 architecture) |
 
 ## Reference
 | Page | Covers |
 | :--- | :--- |
 | [Sources](Sources) | Papers, books, repositories and libraries, with licences and where each is used |
 | [Phase 2 plan](https://github.com/plasmid-labs/plasmid-biomorpher/blob/main/docs/PHASE2_PLAN.md) | Slice-by-slice plan to split the single-file app into TypeScript modules (status: complete) |
+| [Phase 3 NeDO cloth plan](https://github.com/plasmid-labs/plasmid-biomorpher/blob/main/docs/PHASE3_NEDO_CLOTH_PLAN.md) | Deep research on NeDO and slice-by-slice implementation plan (`S0`–`S9`) for WebGPU/CPU cloth & soft-tissue coupling |
 | [Repository bootstrap guide](https://github.com/plasmid-labs/plasmid-biomorpher/blob/main/docs/REPO_BOOTSTRAP.md) | Original project brief, objectives and phased plan |
 | [Provenance](https://github.com/plasmid-labs/plasmid-biomorpher/blob/main/docs/PROVENANCE.md) | Where every file came from; licensing boundary |
 
