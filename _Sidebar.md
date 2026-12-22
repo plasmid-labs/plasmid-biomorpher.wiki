@@ -15,12 +15,15 @@
 - [Guardrails](Findings-Guardrails)
 - [Code vs theory](Findings-Code-vs-Theory)
 - [Phase 2 parity](Findings-Phase2-Parity)
+- [v3.8 NeDO cloth review](Findings-v3.8-NeDO-Cloth-Review)
 - [NeDO research](Findings-NeDO-Research)
 
 **Reference**
 - [Sources](Sources)
+- [v3.8 NeDO cloth review checklist](https://github.com/plasmid-labs/plasmid-biomorpher/blob/main/docs/REVIEW_v3.8_nedo_cloth.md)
 - [v3.6-grab review](https://github.com/plasmid-labs/plasmid-biomorpher/blob/main/docs/REVIEW_v3.6_hand_grab.md)
 - [Phase 2 plan](https://github.com/plasmid-labs/plasmid-biomorpher/blob/main/docs/PHASE2_PLAN.md)
+- [Phase 3 rework plan](https://github.com/plasmid-labs/plasmid-biomorpher/blob/main/docs/PHASE3_REWORK_PLAN.md)
 - [Phase 3 NeDO cloth plan](https://github.com/plasmid-labs/plasmid-biomorpher/blob/main/docs/PHASE3_NEDO_CLOTH_PLAN.md)
 - [Repository bootstrap guide](https://github.com/plasmid-labs/plasmid-biomorpher/blob/main/docs/REPO_BOOTSTRAP.md)
 - [Provenance](https://github.com/plasmid-labs/plasmid-biomorpher/blob/main/docs/PROVENANCE.md)
