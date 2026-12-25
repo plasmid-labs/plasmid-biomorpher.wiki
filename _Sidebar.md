@@ -10,6 +10,7 @@
 
 **Findings**
 - [v3.7 review](Findings-v3.7-Review)
+- [Hand-grab v3.7](Findings-Hand-Grab-v3.7)
 - [XPBD hand-grab review](Findings-XPBD-Hand-Grab-Review)
 - [Slider audit](Findings-Slider-Audit)
 - [Guardrails](Findings-Guardrails)
